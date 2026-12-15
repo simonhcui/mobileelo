@@ -1,0 +1,32 @@
+const express = require("express");
+const router = express.Router();
+
+const jsonData2023 = require("../data/years/2023.json");
+const jsonData2024 = require("../data/years/2024.json");
+const jsonData2025 = require("../data/years/2025.json");
+
+router.get("/2023", (req, res) => {
+  res.render("years/2023", {
+    title: "2023",
+    id: req.params.id,
+    tableData: jsonData2023.tableData,
+  });
+});
+
+router.get("/2024", (req, res) => {
+  res.render("years/2024", {
+    title: "2024",
+    id: req.params.id,
+    tableData: jsonData2024.tableData,
+  });
+});
+
+router.get("/2025", (req, res) => {
+  res.render("years/2025", {
+    title: "2025",
+    id: req.params.id,
+    tableData: jsonData2025.tableData,
+  });
+});
+
+module.exports = router;
