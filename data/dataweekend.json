@@ -2,7 +2,7 @@
   "tableData": [
     {
       "standing": "1",
-      "rank": "/images/rank/silver_4.jpg",
+      "rank": "/images/rank/silver_3.jpg",
       "name": "Trung",
       "win_percentage": "100.00%",
       "wins_losses": "4-0",
@@ -13,7 +13,7 @@
     },
     {
       "standing": "2",
-      "rank": "/images/rank/silver_2.jpg",
+      "rank": "/images/rank/gold_4.jpg",
       "name": "Zane",
       "win_percentage": "87.50%",
       "wins_losses": "7-1",
@@ -24,7 +24,7 @@
     },
     {
       "standing": "3",
-      "rank": "/images/rank/gold_1.jpg",
+      "rank": "/images/rank/plat_2.jpg",
       "name": "Clayton",
       "win_percentage": "81.25%",
       "wins_losses": "13-3",
@@ -35,7 +35,7 @@
     },
     {
       "standing": "4",
-      "rank": "/images/rank/gold_2.jpg",
+      "rank": "/images/rank/plat_3.jpg",
       "name": "Luis",
       "win_percentage": "80.00%",
       "wins_losses": "12-3",
@@ -46,7 +46,7 @@
     },
     {
       "standing": "5",
-      "rank": "/images/rank/diamond_4.jpg",
+      "rank": "/images/rank/mythic.jpg",
       "name": "Nathan",
       "win_percentage": "79.17%",
       "wins_losses": "19-5",
@@ -57,7 +57,7 @@
     },
     {
       "standing": "6",
-      "rank": "/images/rank/plat_2.jpg",
+      "rank": "/images/rank/diamond_3.jpg",
       "name": "Tony",
       "win_percentage": "70.37%",
       "wins_losses": "19-8",
@@ -68,7 +68,7 @@
     },
     {
       "standing": "7",
-      "rank": "/images/rank/plat_3.jpg",
+      "rank": "/images/rank/diamond_4.jpg",
       "name": "Jackson",
       "win_percentage": "68.00%",
       "wins_losses": "17-8",
@@ -79,7 +79,7 @@
     },
     {
       "standing": "8",
-      "rank": "/images/rank/plat_2.jpg",
+      "rank": "/images/rank/diamond_3.jpg",
       "name": "Eric K",
       "win_percentage": "67.86%",
       "wins_losses": "19-9",
@@ -90,7 +90,7 @@
     },
     {
       "standing": "9",
-      "rank": "/images/rank/gold_4.jpg",
+      "rank": "/images/rank/gold_2.jpg",
       "name": "Sonny L",
       "win_percentage": "63.64%",
       "wins_losses": "14-8",
@@ -112,7 +112,7 @@
     },
     {
       "standing": "11",
-      "rank": "/images/rank/gold_4.jpg",
+      "rank": "/images/rank/gold_3.jpg",
       "name": "Kevin S",
       "win_percentage": "60.87%",
       "wins_losses": "14-9",
@@ -123,7 +123,7 @@
     },
     {
       "standing": "12",
-      "rank": "/images/rank/silver_2.jpg",
+      "rank": "/images/rank/silver_1.jpg",
       "name": "Aaron",
       "win_percentage": "58.33%",
       "wins_losses": "7-5",
@@ -134,7 +134,7 @@
     },
     {
       "standing": "13",
-      "rank": "/images/rank/silver_2.jpg",
+      "rank": "/images/rank/gold_4.jpg",
       "name": "Andrew N",
       "win_percentage": "57.14%",
       "wins_losses": "8-6",
@@ -156,7 +156,7 @@
     },
     {
       "standing": "15",
-      "rank": "/images/rank/silver_1.jpg",
+      "rank": "/images/rank/gold_4.jpg",
       "name": "Nick D",
       "win_percentage": "55.00%",
       "wins_losses": "11-9",
@@ -167,7 +167,7 @@
     },
     {
       "standing": "16",
-      "rank": "/images/rank/silver_1.jpg",
+      "rank": "/images/rank/gold_4.jpg",
       "name": "Noah",
       "win_percentage": "54.84%",
       "wins_losses": "17-14",
@@ -178,7 +178,7 @@
     },
     {
       "standing": "17",
-      "rank": "/images/rank/silver_1.jpg",
+      "rank": "/images/rank/gold_4.jpg",
       "name": "Collin",
       "win_percentage": "52.94%",
       "wins_losses": "18-16",
@@ -189,7 +189,7 @@
     },
     {
       "standing": "18",
-      "rank": "/images/rank/gold_4.jpg",
+      "rank": "/images/rank/gold_2.jpg",
       "name": "Chris A",
       "win_percentage": "52.08%",
       "wins_losses": "25-23",
@@ -200,7 +200,7 @@
     },
     {
       "standing": "19",
-      "rank": "/images/rank/silver_3.jpg",
+      "rank": "/images/rank/silver_2.jpg",
       "name": "An",
       "win_percentage": "50.00%",
       "wins_losses": "10-10",
@@ -211,7 +211,7 @@
     },
     {
       "standing": "20",
-      "rank": "/images/rank/bronze_3.jpg",
+      "rank": "/images/rank/bronze_2.jpg",
       "name": "Felix",
       "win_percentage": "50.00%",
       "wins_losses": "6-6",
@@ -233,6 +233,17 @@
     },
     {
       "standing": "22",
+      "rank": "/images/rank/bronze_1.jpg",
+      "name": "Parker",
+      "win_percentage": "50.00%",
+      "wins_losses": "4-4",
+      "total_drafts": "4",
+      "elo": "1494",
+      "last_set": "Chaos",
+      "last_date": "10-3-2026"
+    },
+    {
+      "standing": "23",
       "rank": "/images/rank/bronze_3.jpg",
       "name": "Winston",
       "win_percentage": "50.00%",
@@ -243,19 +254,8 @@
       "last_date": "11-21-2026"
     },
     {
-      "standing": "23",
-      "rank": "/images/rank/bronze_2.jpg",
-      "name": "Parker",
-      "win_percentage": "50.00%",
-      "wins_losses": "4-4",
-      "total_drafts": "4",
-      "elo": "1494",
-      "last_set": "Chaos",
-      "last_date": "10-3-2026"
-    },
-    {
       "standing": "24",
-      "rank": "/images/rank/bronze_3.jpg",
+      "rank": "/images/rank/bronze_2.jpg",
       "name": "Ana",
       "win_percentage": "50.00%",
       "wins_losses": "4-4",
@@ -277,7 +277,7 @@
     },
     {
       "standing": "26",
-      "rank": "/images/rank/gold_4.jpg",
+      "rank": "/images/rank/gold_2.jpg",
       "name": "Thana",
       "win_percentage": "48.78%",
       "wins_losses": "20-21",
@@ -288,7 +288,7 @@
     },
     {
       "standing": "27",
-      "rank": "/images/rank/silver_3.jpg",
+      "rank": "/images/rank/silver_1.jpg",
       "name": "Stephen",
       "win_percentage": "46.88%",
       "wins_losses": "15-17",
@@ -299,7 +299,7 @@
     },
     {
       "standing": "28",
-      "rank": "/images/rank/bronze_3.jpg",
+      "rank": "/images/rank/bronze_2.jpg",
       "name": "Jim",
       "win_percentage": "46.67%",
       "wins_losses": "7-8",
@@ -310,7 +310,7 @@
     },
     {
       "standing": "29",
-      "rank": "/images/rank/bronze_1.jpg",
+      "rank": "/images/rank/silver_4.jpg",
       "name": "Adam S",
       "win_percentage": "46.15%",
       "wins_losses": "12-14",
@@ -321,7 +321,7 @@
     },
     {
       "standing": "30",
-      "rank": "/images/rank/bronze_3.jpg",
+      "rank": "/images/rank/bronze_2.jpg",
       "name": "Luke",
       "win_percentage": "42.86%",
       "wins_losses": "15-20",
@@ -332,7 +332,7 @@
     },
     {
       "standing": "31",
-      "rank": "/images/rank/silver_4.jpg",
+      "rank": "/images/rank/silver_3.jpg",
       "name": "Walski",
       "win_percentage": "42.86%",
       "wins_losses": "9-12",
@@ -354,7 +354,7 @@
     },
     {
       "standing": "33",
-      "rank": "/images/rank/bronze_1.jpg",
+      "rank": "/images/rank/silver_4.jpg",
       "name": "Simon",
       "win_percentage": "38.46%",
       "wins_losses": "10-16",
@@ -487,17 +487,6 @@
     {
       "standing": "45",
       "rank": "/images/rank/bronze_4.jpg",
-      "name": "Kelvin",
-      "win_percentage": "0.00%",
-      "wins_losses": "0-4",
-      "total_drafts": "2",
-      "elo": "1002",
-      "last_set": "Felix Cube",
-      "last_date": "10-15-2026"
-    },
-    {
-      "standing": "46",
-      "rank": "/images/rank/bronze_4.jpg",
       "name": "Mark",
       "win_percentage": "0.00%",
       "wins_losses": "0-4",
@@ -505,6 +494,17 @@
       "elo": "1176",
       "last_set": "Noah Cube",
       "last_date": "11-12-2026"
+    },
+    {
+      "standing": "46",
+      "rank": "/images/rank/bronze_4.jpg",
+      "name": "Kelvin",
+      "win_percentage": "0.00%",
+      "wins_losses": "0-4",
+      "total_drafts": "2",
+      "elo": "1002",
+      "last_set": "Felix Cube",
+      "last_date": "10-15-2026"
     }
   ]
 }
