@@ -57,17 +57,6 @@
     },
     {
       "standing": "6",
-      "rank": "/images/rank/diamond_1.jpg",
-      "name": "Jackson",
-      "win_percentage": "70.37%",
-      "wins_losses": "19-8",
-      "total_drafts": "13",
-      "elo": "2296",
-      "last_set": "MB2",
-      "last_date": "12-18-2026"
-    },
-    {
-      "standing": "7",
       "rank": "/images/rank/diamond_3.jpg",
       "name": "Tony",
       "win_percentage": "70.37%",
@@ -78,13 +67,24 @@
       "last_date": "12-17-2026"
     },
     {
+      "standing": "7",
+      "rank": "/images/rank/diamond_1.jpg",
+      "name": "Jackson",
+      "win_percentage": "70.37%",
+      "wins_losses": "19-8",
+      "total_drafts": "13",
+      "elo": "2296",
+      "last_set": "MB2",
+      "last_date": "12-18-2026"
+    },
+    {
       "standing": "8",
-      "rank": "/images/rank/diamond_3.jpg",
+      "rank": "/images/rank/plat_1.jpg",
       "name": "Eric K",
-      "win_percentage": "66.67%",
-      "wins_losses": "20-10",
+      "win_percentage": "63.33%",
+      "wins_losses": "19-11",
       "total_drafts": "15",
-      "elo": "1724",
+      "elo": "1546",
       "last_set": "MB2",
       "last_date": "12-18-2026"
     },
@@ -117,7 +117,7 @@
       "win_percentage": "59.09%",
       "wins_losses": "13-9",
       "total_drafts": "11",
-      "elo": "1810",
+      "elo": "1781",
       "last_set": "MB2",
       "last_date": "12-18-2026"
     },
@@ -156,6 +156,17 @@
     },
     {
       "standing": "15",
+      "rank": "/images/rank/gold_1.jpg",
+      "name": "Collin",
+      "win_percentage": "55.88%",
+      "wins_losses": "19-15",
+      "total_drafts": "17",
+      "elo": "1841",
+      "last_set": "Collin Cube",
+      "last_date": "12-17-2026"
+    },
+    {
+      "standing": "16",
       "rank": "/images/rank/bronze_1.jpg",
       "name": "David O",
       "win_percentage": "55.56%",
@@ -166,7 +177,7 @@
       "last_date": "12-12-2026"
     },
     {
-      "standing": "16",
+      "standing": "17",
       "rank": "/images/rank/gold_3.jpg",
       "name": "Noah",
       "win_percentage": "54.55%",
@@ -175,17 +186,6 @@
       "elo": "1967",
       "last_set": "MB2",
       "last_date": "12-18-2026"
-    },
-    {
-      "standing": "17",
-      "rank": "/images/rank/gold_4.jpg",
-      "name": "Collin",
-      "win_percentage": "52.94%",
-      "wins_losses": "18-16",
-      "total_drafts": "17",
-      "elo": "1521",
-      "last_set": "Collin Cube",
-      "last_date": "12-17-2026"
     },
     {
       "standing": "18",
@@ -233,17 +233,6 @@
     },
     {
       "standing": "22",
-      "rank": "/images/rank/bronze_3.jpg",
-      "name": "Winston",
-      "win_percentage": "50.00%",
-      "wins_losses": "4-4",
-      "total_drafts": "4",
-      "elo": "1576",
-      "last_set": "AER/OTJ/DFT",
-      "last_date": "11-21-2026"
-    },
-    {
-      "standing": "23",
       "rank": "/images/rank/bronze_1.jpg",
       "name": "Parker",
       "win_percentage": "50.00%",
@@ -254,13 +243,24 @@
       "last_date": "10-3-2026"
     },
     {
-      "standing": "24",
+      "standing": "23",
       "rank": "/images/rank/bronze_2.jpg",
       "name": "Ana",
       "win_percentage": "50.00%",
       "wins_losses": "4-4",
       "total_drafts": "4",
       "elo": "1313",
+      "last_set": "AER/OTJ/DFT",
+      "last_date": "11-21-2026"
+    },
+    {
+      "standing": "24",
+      "rank": "/images/rank/bronze_3.jpg",
+      "name": "Winston",
+      "win_percentage": "50.00%",
+      "wins_losses": "4-4",
+      "total_drafts": "4",
+      "elo": "1576",
       "last_set": "AER/OTJ/DFT",
       "last_date": "11-21-2026"
     },
@@ -282,7 +282,7 @@
       "win_percentage": "47.06%",
       "wins_losses": "8-9",
       "total_drafts": "8",
-      "elo": "1450",
+      "elo": "1433",
       "last_set": "MB2",
       "last_date": "12-18-2026"
     },
@@ -304,7 +304,7 @@
       "win_percentage": "46.51%",
       "wins_losses": "20-23",
       "total_drafts": "21",
-      "elo": "1313",
+      "elo": "1218",
       "last_set": "MB2",
       "last_date": "12-18-2026"
     },
@@ -476,17 +476,6 @@
     {
       "standing": "44",
       "rank": "/images/rank/bronze_4.jpg",
-      "name": "Kelvin",
-      "win_percentage": "0.00%",
-      "wins_losses": "0-4",
-      "total_drafts": "2",
-      "elo": "1002",
-      "last_set": "Felix Cube",
-      "last_date": "10-15-2026"
-    },
-    {
-      "standing": "45",
-      "rank": "/images/rank/bronze_4.jpg",
       "name": "Mark",
       "win_percentage": "0.00%",
       "wins_losses": "0-4",
@@ -494,6 +483,17 @@
       "elo": "1176",
       "last_set": "Noah Cube",
       "last_date": "11-12-2026"
+    },
+    {
+      "standing": "45",
+      "rank": "/images/rank/bronze_4.jpg",
+      "name": "Kelvin",
+      "win_percentage": "0.00%",
+      "wins_losses": "0-4",
+      "total_drafts": "2",
+      "elo": "1002",
+      "last_set": "Felix Cube",
+      "last_date": "10-15-2026"
     }
   ]
 }
