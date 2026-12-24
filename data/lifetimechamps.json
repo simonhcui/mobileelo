@@ -448,22 +448,22 @@
     {
       "Rank": "1",
       "Card": {
-        "text": "Emeritus of Ideation (Retro Frame) (Serial Numbered) (Double Rainbow Foil) #169/500",
-        "url": "https://www.tcgplayer.com/product/689798?Printing=Foil&page=1&irclickid=VeF28VSYGxyKWCA21R0GuUq8UkuTfDQpUVSCVc0&sharedid=&irpid=4931599&irgwc=1&afsrc=1&utm_source=impact&utm_medium=affiliate&utm_campaign=Scryfall,+LLC&Language=English"
-      },
-      "Value": "$10,169",
-      "Player": "Kevin",
-      "Season": "XV"
-    },
-    {
-      "Rank": "2",
-      "Card": {
         "text": "Avatar Aang (Raised Foil)",
         "url": "https://www.tcgplayer.com/product/648742?Printing=Foil&page=1&irclickid=VeF28VSYGxyKWCA21R0GuUq8UkpQ:y2tUVSCVc0&sharedid=&irpid=4931599&irgwc=1&afsrc=1&utm_source=impact&utm_medium=affiliate&utm_campaign=Scryfall,+LLC&Language=English"
       },
       "Value": "$10,000",
       "Player": "Walski",
       "Season": "XIII"
+    },
+    {
+      "Rank": "2",
+      "Card": {
+        "text": "Emeritus of Ideation (Retro Frame) (Serial Numbered) (Double Rainbow Foil) #169/500",
+        "url": "https://www.tcgplayer.com/product/689798?Printing=Foil&page=1&irclickid=VeF28VSYGxyKWCA21R0GuUq8UkuTfDQpUVSCVc0&sharedid=&irpid=4931599&irgwc=1&afsrc=1&utm_source=impact&utm_medium=affiliate&utm_campaign=Scryfall,+LLC&Language=English"
+      },
+      "Value": "$9,169",
+      "Player": "Kevin",
+      "Season": "XV"
     },
     {
       "Rank": "3",
@@ -547,21 +547,19 @@
     }
   ],
   "most_drafts": [
-    { "Rank": "1", "Player": "Clayton", "Num Drafts": "49", "Season": "XIV" },
-    { "Rank": "2", "Player": "Eric K", "Num Drafts": "44", "Season": "XIV" },
-    { "Rank": "2", "Player": "Clayton", "Num Drafts": "44", "Season": "XV" },
-    { "Rank": "3", "Player": "Noah", "Num Drafts": "42", "Season": "XV" },
-    { "Rank": "4", "Player": "Noah", "Num Drafts": "41", "Season": "XIV" },
-    { "Rank": "5", "Player": "Nathan", "Num Drafts": "39", "Season": "XVI" },
-    { "Rank": "6", "Player": "Thana", "Num Drafts": "38", "Season": "XIV" },
-    { "Rank": "7", "Player": "Clayton", "Num Drafts": "37", "Season": "XIII" },
-    { "Rank": "7", "Player": "Collin", "Num Drafts": "37", "Season": "XIII" },
-    { "Rank": "8", "Player": "Eric K", "Num Drafts": "36", "Season": "XIII" },
-    { "Rank": "8", "Player": "Eric K", "Num Drafts": "36", "Season": "XV" },
-    { "Rank": "8", "Player": "Thana", "Num Drafts": "36", "Season": "XV" },
-    { "Rank": "9", "Player": "David K", "Num Drafts": "34", "Season": "XV" },
-    { "Rank": "10", "Player": "Noah", "Num Drafts": "33", "Season": "XIII" },
-    { "Rank": "10", "Player": "Thana", "Num Drafts": "33", "Season": "XIII" },
-    { "Rank": "10", "Player": "David K", "Num Drafts": "33", "Season": "XVI" }
+    { "Rank": "1", "Player": "Thana", "Num Drafts": "58", "Season": "XVII" },
+    { "Rank": "2", "Player": "Clayton", "Num Drafts": "49", "Season": "XIV" },
+    { "Rank": "3", "Player": "Nathan", "Num Drafts": "48", "Season": "XVII" },
+    { "Rank": "3", "Player": "Eric K", "Num Drafts": "48", "Season": "XVII" },
+    { "Rank": "4", "Player": "Eric K", "Num Drafts": "44", "Season": "XIV" },
+    { "Rank": "4", "Player": "Clayton", "Num Drafts": "44", "Season": "XV" },
+    { "Rank": "5", "Player": "Noah", "Num Drafts": "42", "Season": "XV" },
+    { "Rank": "6", "Player": "Noah", "Num Drafts": "41", "Season": "XIV" },
+    { "Rank": "7", "Player": "Noah", "Num Drafts": "40", "Season": "XVII" },
+    { "Rank": "8", "Player": "Nathan", "Num Drafts": "39", "Season": "XVI" },
+    { "Rank": "9", "Player": "Thana", "Num Drafts": "38", "Season": "XIV" },
+    { "Rank": "9", "Player": "An", "Num Drafts": "38", "Season": "XVII" },
+    { "Rank": "10", "Player": "Clayton", "Num Drafts": "37", "Season": "XIII" },
+    { "Rank": "10", "Player": "Collin", "Num Drafts": "37", "Season": "XIII" }
   ]
 }

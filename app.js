@@ -144,6 +144,7 @@ app.get("/search", (req, res) => {
     "zane",
     "grant",
     "felix",
+    "jackson",
   ];
 
   if (searchQuery) {

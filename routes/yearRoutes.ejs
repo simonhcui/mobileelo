@@ -4,6 +4,7 @@ const router = express.Router();
 const jsonData2023 = require("../data/years/2023.json");
 const jsonData2024 = require("../data/years/2024.json");
 const jsonData2025 = require("../data/years/2025.json");
+const jsonData2026 = require("../data/years/2026.json");
 
 router.get("/2023", (req, res) => {
   res.render("years/2023", {
@@ -26,6 +27,14 @@ router.get("/2025", (req, res) => {
     title: "2025",
     id: req.params.id,
     tableData: jsonData2025.tableData,
+  });
+});
+
+router.get("/2026", (req, res) => {
+  res.render("years/2026", {
+    title: "2026",
+    id: req.params.id,
+    tableData: jsonData2026.tableData,
   });
 });
 

@@ -1,0 +1,36 @@
+{
+  "tableData": [
+    {
+      "Season": "16 Weekday",
+      "Ranking": "NR",
+      "Win %": "61.11%",
+      "Record": "11-7",
+      "Drafts": "9",
+      "Rank": "/images/rank/silver_3.jpg"
+    },
+    {
+      "Season": "16 Weekday",
+      "Ranking": "NR",
+      "Win %": "100.00%",
+      "Record": "4-0",
+      "Drafts": "2",
+      "Rank": "/images/rank/plat_3.jpg"
+    },
+    {
+      "Season": "17 Classic",
+      "Ranking": "8",
+      "Win %": "53.33%",
+      "Record": "16-14",
+      "Drafts": "15",
+      "Rank": "/images/rank/plat_2.jpg"
+    },
+    {
+      "Season": "17 Wildcard",
+      "Ranking": "2",
+      "Win %": "74.19%",
+      "Record": "23-8",
+      "Drafts": "15",
+      "Rank": "/images/rank/mythic.jpg"
+    }
+  ]
+}

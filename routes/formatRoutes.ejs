@@ -70,6 +70,10 @@ const jsonDataEld = require("../data/formats/eld/ELD.json");
 const jsonDataEldColor = require("../data/formats/eld/eldcolordata.json");
 const jsonDataEldArchetype = require("../data/formats/eld/eldarchetypedata.json");
 
+const jsonDataDsk = require("../data/formats/dsk/DSK.json");
+const jsonDataDskColor = require("../data/formats/dsk/dskcolordata.json");
+const jsonDataDskArchetype = require("../data/formats/dsk/dskarchetypedata.json");
+
 const jsonDataVanguard = require("../data/formats/vanguard/vanguarddata.json");
 const jsonDataInactiveVanguard = require("../data/formats/vanguard/inactivevanguarddata.json");
 
@@ -247,6 +251,16 @@ router.get("/eld", (req, res) => {
     tableData: jsonDataEld.tableData,
     colorData: jsonDataEldColor.tableData,
     archetypeData: jsonDataEldArchetype.tableData,
+  });
+});
+
+router.get("/dsk", (req, res) => {
+  res.render("formats/dsk", {
+    title: "DSK",
+    id: req.params.id,
+    tableData: jsonDataDsk.tableData,
+    colorData: jsonDataDskColor.tableData,
+    archetypeData: jsonDataDskArchetype.tableData,
   });
 });
 

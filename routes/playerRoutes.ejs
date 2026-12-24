@@ -49,6 +49,9 @@ const frankDataMatchup = require("../data/players/matchups/frank_matchups.json")
 const grantData = require("../data/players/seasons/grant.json");
 const grantDataFormat = require("../data/players/formats/grant_format.json");
 const grantDataMatchup = require("../data/players/matchups/grant_matchups.json");
+const jacksonData = require("../data/players/seasons/jackson.json");
+const jacksonDataFormat = require("../data/players/formats/jackson_format.json");
+const jacksonDataMatchup = require("../data/players/matchups/jackson_matchups.json");
 const jacobData = require("../data/players/seasons/jacob.json");
 const jacobDataFormat = require("../data/players/formats/jacob_format.json");
 const jacobDataMatchup = require("../data/players/matchups/jacob_matchups.json");
@@ -719,6 +722,19 @@ router.get("/felix", (req, res) => {
     tableData: felixData.tableData,
     formatData: felixDataFormat.formatData,
     matchups: felixDataMatchup.matchups,
+    profiles: profileNames,
+  });
+});
+
+router.get("/jackson", (req, res) => {
+  res.render("players/jackson", {
+    title: "Jackson",
+    id: req.params.id,
+    imagePath: "/images/profile/jacksonprofile.jpg",
+    planeswalkerPath: "/images/planeswalker/apprentice.jpg",
+    tableData: jacksonData.tableData,
+    formatData: jacksonDataFormat.formatData,
+    matchups: jacksonDataMatchup.matchups,
     profiles: profileNames,
   });
 });
