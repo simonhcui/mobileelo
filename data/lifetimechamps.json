@@ -209,6 +209,20 @@
       "Player": "Eric K",
       "Num Drafts": "6",
       "Winrate": "75.00%"
+    },
+    {
+      "Season": "XVII",
+      "Title": "Classic",
+      "Player": "???",
+      "Num Drafts": "???",
+      "Winrate": "???%"
+    },
+    {
+      "Season": "XVII",
+      "Title": "Wildcard",
+      "Player": "Nathan",
+      "Num Drafts": "12",
+      "Winrate": "79.17%"
     }
   ],
   "moneyData": [
@@ -406,7 +420,7 @@
       "Rank": "1",
       "Player": "Kevin",
       "Best Pull": "Emeritus of Ideation (Retro Frame) (Serial Numbered) (Double Rainbow Foil) #169/500",
-      "Value": "$10,169"
+      "Value": "$9,169"
     },
     {
       "Season": "XV",
@@ -442,6 +456,27 @@
       "Player": "David K",
       "Best Pull": "Natural Brilliance, Satono Diamond (SP) - Umamusume",
       "Value": "$300"
+    },
+    {
+      "Season": "XVII",
+      "Rank": "1",
+      "Player": "Sonny",
+      "Best Pull": "Return to the Light Realms (Borderless) (Facet Foil) ",
+      "Value": "$529"
+    },
+    {
+      "Season": "XVII",
+      "Rank": "2",
+      "Player": "Walski",
+      "Best Pull": "Hexhaven Invigorator (Borderless) (Facet Foil)",
+      "Value": "$500"
+    },
+    {
+      "Season": "XVII",
+      "Rank": "3",
+      "Player": "Marco",
+      "Best Pull": "The One Ring (Borderless) (Surge Foil)",
+      "Value": "$490"
     }
   ],
   "top_10_money": [
@@ -561,5 +596,756 @@
     { "Rank": "9", "Player": "An", "Num Drafts": "38", "Season": "XVII" },
     { "Rank": "10", "Player": "Clayton", "Num Drafts": "37", "Season": "XIII" },
     { "Rank": "10", "Player": "Collin", "Num Drafts": "37", "Season": "XIII" }
+  ],
+  "archetype_leaders_one": [
+    {
+      "archetype": "Mono W",
+      "player": "Felix",
+      "wins": 1,
+      "losses": 1,
+      "games_played": 2,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Mono W",
+      "player": "Luke",
+      "wins": 1,
+      "losses": 1,
+      "games_played": 2,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Mono W",
+      "player": "Noah",
+      "wins": 1,
+      "losses": 1,
+      "games_played": 2,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Mono U",
+      "player": "Eric K",
+      "wins": 4,
+      "losses": 1,
+      "games_played": 5,
+      "winrate": "80.00%"
+    },
+    {
+      "archetype": "Mono U",
+      "player": "Collin",
+      "wins": 1,
+      "losses": 1,
+      "games_played": 2,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Mono U",
+      "player": "Nathan",
+      "wins": 1,
+      "losses": 1,
+      "games_played": 2,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Mono B",
+      "player": "Adam",
+      "wins": 3,
+      "losses": 0,
+      "games_played": 3,
+      "winrate": "100.00%"
+    },
+    {
+      "archetype": "Mono B",
+      "player": "Juwan",
+      "wins": 2,
+      "losses": 1,
+      "games_played": 3,
+      "winrate": "66.67%"
+    },
+    {
+      "archetype": "Mono B",
+      "player": "Zane",
+      "wins": 1,
+      "losses": 2,
+      "games_played": 3,
+      "winrate": "33.33%"
+    },
+    {
+      "archetype": "Mono R",
+      "player": "Bastion",
+      "wins": 3,
+      "losses": 0,
+      "games_played": 3,
+      "winrate": "100.00%"
+    },
+    {
+      "archetype": "Mono R",
+      "player": "Juwan",
+      "wins": 3,
+      "losses": 0,
+      "games_played": 3,
+      "winrate": "100.00%"
+    },
+    {
+      "archetype": "Mono R",
+      "player": "RJ",
+      "wins": 1,
+      "losses": 2,
+      "games_played": 3,
+      "winrate": "33.33%"
+    },
+    {
+      "archetype": "Mono G",
+      "player": "Eric K",
+      "wins": 2,
+      "losses": 2,
+      "games_played": 4,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Mono G",
+      "player": "Jackson",
+      "wins": 1,
+      "losses": 1,
+      "games_played": 2,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Mono G",
+      "player": "Simon",
+      "wins": 1,
+      "losses": 1,
+      "games_played": 2,
+      "winrate": "50.00%"
+    }
+  ],
+  "archetype_leaders_two": [
+    {
+      "archetype": "Azorius",
+      "player": "Noah",
+      "wins": 18,
+      "losses": 14,
+      "games_played": 32,
+      "winrate": "56.25%"
+    },
+    {
+      "archetype": "Azorius",
+      "player": "Nick D",
+      "wins": 14,
+      "losses": 14,
+      "games_played": 28,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Azorius",
+      "player": "Eric K",
+      "wins": 16,
+      "losses": 10,
+      "games_played": 26,
+      "winrate": "61.54%"
+    },
+    {
+      "archetype": "Boros",
+      "player": "Eric K",
+      "wins": 42,
+      "losses": 23,
+      "games_played": 65,
+      "winrate": "64.62%"
+    },
+    {
+      "archetype": "Boros",
+      "player": "Chris A",
+      "wins": 23,
+      "losses": 20,
+      "games_played": 43,
+      "winrate": "53.49%"
+    },
+    {
+      "archetype": "Boros",
+      "player": "Simon",
+      "wins": 18,
+      "losses": 16,
+      "games_played": 34,
+      "winrate": "52.94%"
+    },
+    {
+      "archetype": "Dimir",
+      "player": "Noah",
+      "wins": 19,
+      "losses": 13,
+      "games_played": 32,
+      "winrate": "59.38%"
+    },
+    {
+      "archetype": "Dimir",
+      "player": "Thana",
+      "wins": 12,
+      "losses": 18,
+      "games_played": 30,
+      "winrate": "40.00%"
+    },
+    {
+      "archetype": "Dimir",
+      "player": "Chris A",
+      "wins": 15,
+      "losses": 14,
+      "games_played": 29,
+      "winrate": "51.72%"
+    },
+    {
+      "archetype": "Golgari",
+      "player": "Thana",
+      "wins": 17,
+      "losses": 9,
+      "games_played": 26,
+      "winrate": "65.38%"
+    },
+    {
+      "archetype": "Golgari",
+      "player": "Chris A",
+      "wins": 12,
+      "losses": 13,
+      "games_played": 25,
+      "winrate": "48.00%"
+    },
+    {
+      "archetype": "Golgari",
+      "player": "Clayton",
+      "wins": 13,
+      "losses": 5,
+      "games_played": 18,
+      "winrate": "72.22%"
+    },
+    {
+      "archetype": "Gruul",
+      "player": "Chris A",
+      "wins": 19,
+      "losses": 8,
+      "games_played": 27,
+      "winrate": "70.37%"
+    },
+    {
+      "archetype": "Gruul",
+      "player": "Juwan",
+      "wins": 7,
+      "losses": 11,
+      "games_played": 18,
+      "winrate": "38.89%"
+    },
+    {
+      "archetype": "Gruul",
+      "player": "Eric K",
+      "wins": 12,
+      "losses": 4,
+      "games_played": 16,
+      "winrate": "75.00%"
+    },
+    {
+      "archetype": "Izzet",
+      "player": "Clayton",
+      "wins": 24,
+      "losses": 9,
+      "games_played": 33,
+      "winrate": "72.73%"
+    },
+    {
+      "archetype": "Izzet",
+      "player": "Noah",
+      "wins": 14,
+      "losses": 10,
+      "games_played": 24,
+      "winrate": "58.33%"
+    },
+    {
+      "archetype": "Izzet",
+      "player": "Thana",
+      "wins": 8,
+      "losses": 15,
+      "games_played": 23,
+      "winrate": "34.78%"
+    },
+    {
+      "archetype": "Orzhov",
+      "player": "Thana",
+      "wins": 16,
+      "losses": 18,
+      "games_played": 34,
+      "winrate": "47.06%"
+    },
+    {
+      "archetype": "Orzhov",
+      "player": "Nathan",
+      "wins": 15,
+      "losses": 7,
+      "games_played": 22,
+      "winrate": "68.18%"
+    },
+    {
+      "archetype": "Orzhov",
+      "player": "Matt Y",
+      "wins": 15,
+      "losses": 3,
+      "games_played": 18,
+      "winrate": "83.33%"
+    },
+    {
+      "archetype": "Rakdos",
+      "player": "Clayton",
+      "wins": 23,
+      "losses": 21,
+      "games_played": 44,
+      "winrate": "52.27%"
+    },
+    {
+      "archetype": "Rakdos",
+      "player": "Juwan",
+      "wins": 20,
+      "losses": 12,
+      "games_played": 32,
+      "winrate": "62.50%"
+    },
+    {
+      "archetype": "Rakdos",
+      "player": "Thana",
+      "wins": 18,
+      "losses": 14,
+      "games_played": 32,
+      "winrate": "56.25%"
+    },
+    {
+      "archetype": "Selesnya",
+      "player": "Chris A",
+      "wins": 29,
+      "losses": 10,
+      "games_played": 39,
+      "winrate": "74.36%"
+    },
+    {
+      "archetype": "Selesnya",
+      "player": "Nathan",
+      "wins": 16,
+      "losses": 2,
+      "games_played": 18,
+      "winrate": "88.89%"
+    },
+    {
+      "archetype": "Selesnya",
+      "player": "Simon",
+      "wins": 10,
+      "losses": 7,
+      "games_played": 17,
+      "winrate": "58.82%"
+    },
+    {
+      "archetype": "Simic",
+      "player": "Chris A",
+      "wins": 10,
+      "losses": 11,
+      "games_played": 21,
+      "winrate": "47.62%"
+    },
+    {
+      "archetype": "Simic",
+      "player": "Zane",
+      "wins": 7,
+      "losses": 7,
+      "games_played": 14,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Simic",
+      "player": "Stephen",
+      "wins": 5,
+      "losses": 9,
+      "games_played": 14,
+      "winrate": "35.71%"
+    }
+  ],
+  "archetype_leaders_three": [
+    {
+      "archetype": "Abzan",
+      "player": "Collin",
+      "wins": 10,
+      "losses": 8,
+      "games_played": 18,
+      "winrate": "55.56%"
+    },
+    {
+      "archetype": "Abzan",
+      "player": "Adam",
+      "wins": 9,
+      "losses": 6,
+      "games_played": 15,
+      "winrate": "60.00%"
+    },
+    {
+      "archetype": "Abzan",
+      "player": "Juwan",
+      "wins": 6,
+      "losses": 9,
+      "games_played": 15,
+      "winrate": "40.00%"
+    },
+    {
+      "archetype": "Bant",
+      "player": "Travis",
+      "wins": 7,
+      "losses": 7,
+      "games_played": 14,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Bant",
+      "player": "Eric K",
+      "wins": 7,
+      "losses": 6,
+      "games_played": 13,
+      "winrate": "53.85%"
+    },
+    {
+      "archetype": "Bant",
+      "player": "Matt Y",
+      "wins": 6,
+      "losses": 6,
+      "games_played": 12,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Esper",
+      "player": "Adam",
+      "wins": 15,
+      "losses": 3,
+      "games_played": 18,
+      "winrate": "83.33%"
+    },
+    {
+      "archetype": "Esper",
+      "player": "Collin",
+      "wins": 11,
+      "losses": 7,
+      "games_played": 18,
+      "winrate": "61.11%"
+    },
+    {
+      "archetype": "Esper",
+      "player": "Noah",
+      "wins": 10,
+      "losses": 6,
+      "games_played": 16,
+      "winrate": "62.50%"
+    },
+    {
+      "archetype": "Grixis",
+      "player": "Nick D",
+      "wins": 28,
+      "losses": 14,
+      "games_played": 42,
+      "winrate": "66.67%"
+    },
+    {
+      "archetype": "Grixis",
+      "player": "Clayton",
+      "wins": 14,
+      "losses": 3,
+      "games_played": 17,
+      "winrate": "82.35%"
+    },
+    {
+      "archetype": "Grixis",
+      "player": "Simon",
+      "wins": 8,
+      "losses": 8,
+      "games_played": 16,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "Jeskai",
+      "player": "Jacob",
+      "wins": 2,
+      "losses": 13,
+      "games_played": 15,
+      "winrate": "13.33%"
+    },
+    {
+      "archetype": "Jeskai",
+      "player": "Noah",
+      "wins": 9,
+      "losses": 3,
+      "games_played": 12,
+      "winrate": "75.00%"
+    },
+    {
+      "archetype": "Jeskai",
+      "player": "Chris A",
+      "wins": 5,
+      "losses": 7,
+      "games_played": 12,
+      "winrate": "41.67%"
+    },
+    {
+      "archetype": "Jund",
+      "player": "Jacob",
+      "wins": 5,
+      "losses": 16,
+      "games_played": 21,
+      "winrate": "23.81%"
+    },
+    {
+      "archetype": "Jund",
+      "player": "Matt Y",
+      "wins": 9,
+      "losses": 6,
+      "games_played": 15,
+      "winrate": "60.00%"
+    },
+    {
+      "archetype": "Jund",
+      "player": "Nick D",
+      "wins": 8,
+      "losses": 5,
+      "games_played": 13,
+      "winrate": "61.54%"
+    },
+    {
+      "archetype": "Mardu",
+      "player": "Matt Y",
+      "wins": 13,
+      "losses": 9,
+      "games_played": 22,
+      "winrate": "59.09%"
+    },
+    {
+      "archetype": "Mardu",
+      "player": "Simon",
+      "wins": 8,
+      "losses": 9,
+      "games_played": 17,
+      "winrate": "47.06%"
+    },
+    {
+      "archetype": "Mardu",
+      "player": "Sonny",
+      "wins": 8,
+      "losses": 5,
+      "games_played": 13,
+      "winrate": "61.54%"
+    },
+    {
+      "archetype": "Naya",
+      "player": "Matt Y",
+      "wins": 12,
+      "losses": 9,
+      "games_played": 21,
+      "winrate": "57.14%"
+    },
+    {
+      "archetype": "Naya",
+      "player": "Clayton",
+      "wins": 8,
+      "losses": 6,
+      "games_played": 14,
+      "winrate": "57.14%"
+    },
+    {
+      "archetype": "Naya",
+      "player": "Travis",
+      "wins": 1,
+      "losses": 13,
+      "games_played": 14,
+      "winrate": "7.14%"
+    },
+    {
+      "archetype": "Sultai",
+      "player": "Matt Y",
+      "wins": 18,
+      "losses": 14,
+      "games_played": 32,
+      "winrate": "56.25%"
+    },
+    {
+      "archetype": "Sultai",
+      "player": "Simon",
+      "wins": 9,
+      "losses": 16,
+      "games_played": 25,
+      "winrate": "36.00%"
+    },
+    {
+      "archetype": "Sultai",
+      "player": "Clayton",
+      "wins": 16,
+      "losses": 3,
+      "games_played": 19,
+      "winrate": "84.21%"
+    },
+    {
+      "archetype": "Temur",
+      "player": "Noah",
+      "wins": 19,
+      "losses": 12,
+      "games_played": 31,
+      "winrate": "61.29%"
+    },
+    {
+      "archetype": "Temur",
+      "player": "Matt Y",
+      "wins": 12,
+      "losses": 11,
+      "games_played": 23,
+      "winrate": "52.17%"
+    },
+    {
+      "archetype": "Temur",
+      "player": "Simon",
+      "wins": 9,
+      "losses": 11,
+      "games_played": 20,
+      "winrate": "45.00%"
+    }
+  ],
+  "archetype_leaders_four": [
+    {
+      "archetype": "4c no white",
+      "player": "Evan S",
+      "wins": 8,
+      "losses": 5,
+      "games_played": 13,
+      "winrate": "61.54%"
+    },
+    {
+      "archetype": "4c no white",
+      "player": "Matt Y",
+      "wins": 8,
+      "losses": 3,
+      "games_played": 11,
+      "winrate": "72.73%"
+    },
+    {
+      "archetype": "4c no white",
+      "player": "Noah",
+      "wins": 7,
+      "losses": 3,
+      "games_played": 10,
+      "winrate": "70.00%"
+    },
+    {
+      "archetype": "4c no blue",
+      "player": "Eric K",
+      "wins": 4,
+      "losses": 4,
+      "games_played": 8,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "4c no blue",
+      "player": "Matt Y",
+      "wins": 4,
+      "losses": 2,
+      "games_played": 6,
+      "winrate": "66.67%"
+    },
+    {
+      "archetype": "4c no blue",
+      "player": "Noah",
+      "wins": 3,
+      "losses": 3,
+      "games_played": 6,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "4c no black",
+      "player": "Noah",
+      "wins": 6,
+      "losses": 3,
+      "games_played": 9,
+      "winrate": "66.67%"
+    },
+    {
+      "archetype": "4c no black",
+      "player": "Sonny",
+      "wins": 5,
+      "losses": 3,
+      "games_played": 8,
+      "winrate": "62.50%"
+    },
+    {
+      "archetype": "4c no black",
+      "player": "John K",
+      "wins": 3,
+      "losses": 4,
+      "games_played": 7,
+      "winrate": "42.86%"
+    },
+    {
+      "archetype": "4c no red",
+      "player": "Matt Y",
+      "wins": 17,
+      "losses": 8,
+      "games_played": 25,
+      "winrate": "68.00%"
+    },
+    {
+      "archetype": "4c no red",
+      "player": "Simon",
+      "wins": 7,
+      "losses": 4,
+      "games_played": 11,
+      "winrate": "63.64%"
+    },
+    {
+      "archetype": "4c no red",
+      "player": "Sonny",
+      "wins": 3,
+      "losses": 5,
+      "games_played": 8,
+      "winrate": "37.50%"
+    },
+    {
+      "archetype": "4c no green",
+      "player": "Simon",
+      "wins": 6,
+      "losses": 6,
+      "games_played": 12,
+      "winrate": "50.00%"
+    },
+    {
+      "archetype": "4c no green",
+      "player": "Matt Y",
+      "wins": 4,
+      "losses": 6,
+      "games_played": 10,
+      "winrate": "40.00%"
+    },
+    {
+      "archetype": "4c no green",
+      "player": "Nick D",
+      "wins": 7,
+      "losses": 1,
+      "games_played": 8,
+      "winrate": "87.50%"
+    }
+  ],
+  "archetype_leaders_five": [
+    {
+      "player": "Simon",
+      "wins": 20,
+      "losses": 20,
+      "games_played": 40,
+      "winrate": "50.00%"
+    },
+    {
+      "player": "John K",
+      "wins": 7,
+      "losses": 18,
+      "games_played": 25,
+      "winrate": "28.00%"
+    },
+    {
+      "player": "Noah",
+      "wins": 12,
+      "losses": 8,
+      "games_played": 20,
+      "winrate": "60.00%"
+    }
   ]
 }

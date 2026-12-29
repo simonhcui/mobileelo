@@ -98,6 +98,11 @@ app.get("/lifetimechamps", (req, res) => {
     moneyData: jsonDataLifetimeChamps.moneyData,
     top_10_money: jsonDataLifetimeChamps.top_10_money,
     most_drafts: jsonDataLifetimeChamps.most_drafts,
+    archetype_leaders_one: jsonDataLifetimeChamps.archetype_leaders_one,
+    archetype_leaders_two: jsonDataLifetimeChamps.archetype_leaders_two,
+    archetype_leaders_three: jsonDataLifetimeChamps.archetype_leaders_three,
+    archetype_leaders_four: jsonDataLifetimeChamps.archetype_leaders_four,
+    archetype_leaders_five: jsonDataLifetimeChamps.archetype_leaders_five,
   });
 });
 
