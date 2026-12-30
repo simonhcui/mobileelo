@@ -213,9 +213,9 @@
     {
       "Season": "XVII",
       "Title": "Classic",
-      "Player": "???",
-      "Num Drafts": "???",
-      "Winrate": "???%"
+      "Player": "Clayton",
+      "Num Drafts": "11",
+      "Winrate": "72.73%"
     },
     {
       "Season": "XVII",
@@ -582,7 +582,7 @@
     }
   ],
   "most_drafts": [
-    { "Rank": "1", "Player": "Thana", "Num Drafts": "58", "Season": "XVII" },
+    { "Rank": "1", "Player": "Thana", "Num Drafts": "57", "Season": "XVII" },
     { "Rank": "2", "Player": "Clayton", "Num Drafts": "49", "Season": "XIV" },
     { "Rank": "3", "Player": "Nathan", "Num Drafts": "48", "Season": "XVII" },
     { "Rank": "3", "Player": "Eric K", "Num Drafts": "48", "Season": "XVII" },
@@ -593,7 +593,7 @@
     { "Rank": "7", "Player": "Noah", "Num Drafts": "40", "Season": "XVII" },
     { "Rank": "8", "Player": "Nathan", "Num Drafts": "39", "Season": "XVI" },
     { "Rank": "9", "Player": "Thana", "Num Drafts": "38", "Season": "XIV" },
-    { "Rank": "9", "Player": "An", "Num Drafts": "38", "Season": "XVII" },
+    { "Rank": "10", "Player": "An", "Num Drafts": "37", "Season": "XVII" },
     { "Rank": "10", "Player": "Clayton", "Num Drafts": "37", "Season": "XIII" },
     { "Rank": "10", "Player": "Collin", "Num Drafts": "37", "Season": "XIII" }
   ],
