@@ -22,6 +22,8 @@ const jsonData15 = require("../data/past_seasons/season15data.json");
 const jsonData15Weekend = require("../data/past_seasons/season15weekenddata.json");
 const jsonData16 = require("../data/past_seasons/season16data.json");
 const jsonData16Weekend = require("../data/past_seasons/season16weekenddata.json");
+const jsonData17 = require("../data/past_seasons/season17data.json");
+const jsonData17Wildcard = require("../data/past_seasons/season17wildcarddata.json");
 
 router.get("/1", (req, res) => {
   res.render("seasons/seasonone", {
@@ -153,6 +155,15 @@ router.get("/16", (req, res) => {
     id: req.params.id,
     tableData: jsonData16.tableData,
     weekendData: jsonData16Weekend.tableData,
+  });
+});
+
+router.get("/17", (req, res) => {
+  res.render("seasons/seasonseventeen", {
+    title: "Season Seventeen",
+    id: req.params.id,
+    tableData: jsonData17.tableData,
+    weekendData: jsonData17Wildcard.tableData,
   });
 });
 

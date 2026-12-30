@@ -33,45 +33,15 @@
     {
       "rank": "4",
       "name": "Clayton",
-      "win_percentage": "70.21%",
-      "wins_losses": "33-14",
-      "total_drafts": "22",
-      "glicko": "1691 ± 76",
-      "gxe": "67.43%",
-      "last_date": "4-3-2026"
+      "win_percentage": "69.39%",
+      "wins_losses": "34-15",
+      "total_drafts": "23",
+      "glicko": "1677 ± 75",
+      "gxe": "66.24%",
+      "last_date": "12-19-2026"
     },
     {
       "rank": "5",
-      "name": "Jim",
-      "win_percentage": "69.23%",
-      "wins_losses": "9-4",
-      "total_drafts": "6",
-      "glicko": "1804 ± 119",
-      "gxe": "75.66%",
-      "last_date": "4-10-2026"
-    },
-    {
-      "rank": "6",
-      "name": "Tony",
-      "win_percentage": "66.67%",
-      "wins_losses": "8-4",
-      "total_drafts": "6",
-      "glicko": "1581 ± 125",
-      "gxe": "57.48%",
-      "last_date": "1-29-2026"
-    },
-    {
-      "rank": "7",
-      "name": "Simon",
-      "win_percentage": "66.67%",
-      "wins_losses": "8-4",
-      "total_drafts": "6",
-      "glicko": "1633 ± 114",
-      "gxe": "62.21%",
-      "last_date": "4-10-2026"
-    },
-    {
-      "rank": "8",
       "name": "Todd",
       "win_percentage": "66.67%",
       "wins_losses": "4-2",
@@ -81,37 +51,77 @@
       "last_date": "7-3-2025"
     },
     {
-      "rank": "9",
+      "rank": "6",
+      "name": "Jim",
+      "win_percentage": "64.71%",
+      "wins_losses": "11-6",
+      "total_drafts": "8",
+      "glicko": "1746 ± 110",
+      "gxe": "71.59%",
+      "last_date": "12-29-2026"
+    },
+    {
+      "rank": "7",
       "name": "Eric K",
-      "win_percentage": "64.15%",
-      "wins_losses": "34-19",
-      "total_drafts": "25",
-      "glicko": "1651 ± 72",
-      "gxe": "64.03%",
-      "last_date": "4-10-2026"
+      "win_percentage": "63.64%",
+      "wins_losses": "35-20",
+      "total_drafts": "26",
+      "glicko": "1632 ± 72",
+      "gxe": "62.34%",
+      "last_date": "12-10-2026"
+    },
+    {
+      "rank": "8",
+      "name": "Matt Y",
+      "win_percentage": "61.90%",
+      "wins_losses": "26-16",
+      "total_drafts": "21",
+      "glicko": "1649 ± 76",
+      "gxe": "63.81%",
+      "last_date": "12-29-2026"
+    },
+    {
+      "rank": "9",
+      "name": "Simon",
+      "win_percentage": "57.14%",
+      "wins_losses": "8-6",
+      "total_drafts": "7",
+      "glicko": "1535 ± 107",
+      "gxe": "53.31%",
+      "last_date": "12-19-2026"
     },
     {
       "rank": "10",
-      "name": "Matt Y",
-      "win_percentage": "61.76%",
-      "wins_losses": "21-13",
-      "total_drafts": "17",
-      "glicko": "1641 ± 81",
-      "gxe": "63.04%",
-      "last_date": "3-20-2026"
+      "name": "Tony",
+      "win_percentage": "56.25%",
+      "wins_losses": "9-7",
+      "total_drafts": "8",
+      "glicko": "1508 ± 108",
+      "gxe": "50.77%",
+      "last_date": "12-3-2026"
     },
     {
       "rank": "11",
       "name": "Noah",
-      "win_percentage": "54.00%",
-      "wins_losses": "27-23",
-      "total_drafts": "24",
-      "glicko": "1613 ± 71",
-      "gxe": "60.62%",
-      "last_date": "4-10-2026"
+      "win_percentage": "55.77%",
+      "wins_losses": "29-23",
+      "total_drafts": "25",
+      "glicko": "1625 ± 71",
+      "gxe": "61.66%",
+      "last_date": "11-19-2026"
     },
     {
       "rank": "12",
+      "name": "Thana",
+      "win_percentage": "51.11%",
+      "wins_losses": "23-22",
+      "total_drafts": "22",
+      "glicko": "1535 ± 73",
+      "gxe": "53.28%",
+      "last_date": "12-29-2026"
+    },
+    {
+      "rank": "13",
       "name": "Adam",
       "win_percentage": "50.00%",
       "wins_losses": "4-4",
@@ -121,7 +131,7 @@
       "last_date": "1-10-2026"
     },
     {
-      "rank": "13",
+      "rank": "14",
       "name": "Ana",
       "win_percentage": "50.00%",
       "wins_losses": "3-3",
@@ -131,17 +141,17 @@
       "last_date": "12-13-2025"
     },
     {
-      "rank": "14",
-      "name": "Thana",
-      "win_percentage": "48.78%",
-      "wins_losses": "20-21",
-      "total_drafts": "20",
-      "glicko": "1508 ± 75",
-      "gxe": "50.80%",
-      "last_date": "4-10-2026"
+      "rank": "15",
+      "name": "Nathan",
+      "win_percentage": "44.00%",
+      "wins_losses": "11-14",
+      "total_drafts": "12",
+      "glicko": "1489 ± 88",
+      "gxe": "48.95%",
+      "last_date": "12-19-2026"
     },
     {
-      "rank": "15",
+      "rank": "16",
       "name": "Chris A",
       "win_percentage": "42.86%",
       "wins_losses": "6-8",
@@ -151,7 +161,7 @@
       "last_date": "1-29-2026"
     },
     {
-      "rank": "16",
+      "rank": "17",
       "name": "Andrew K",
       "win_percentage": "41.67%",
       "wins_losses": "5-7",
@@ -159,16 +169,6 @@
       "glicko": "1508 ± 115",
       "gxe": "50.72%",
       "last_date": "4-10-2026"
-    },
-    {
-      "rank": "17",
-      "name": "Luke",
-      "win_percentage": "40.00%",
-      "wins_losses": "10-15",
-      "total_drafts": "12",
-      "glicko": "1388 ± 89",
-      "gxe": "39.58%",
-      "last_date": "1-29-2026"
     },
     {
       "rank": "18",
@@ -182,6 +182,26 @@
     },
     {
       "rank": "19",
+      "name": "An",
+      "win_percentage": "37.50%",
+      "wins_losses": "3-5",
+      "total_drafts": "4",
+      "glicko": "1301 ± 133",
+      "gxe": "32.35%",
+      "last_date": "12-29-2026"
+    },
+    {
+      "rank": "20",
+      "name": "Luke",
+      "win_percentage": "36.36%",
+      "wins_losses": "12-21",
+      "total_drafts": "16",
+      "glicko": "1394 ± 82",
+      "gxe": "40.12%",
+      "last_date": "12-29-2026"
+    },
+    {
+      "rank": "21",
       "name": "Marco",
       "win_percentage": "33.33%",
       "wins_losses": "2-4",
@@ -191,7 +211,7 @@
       "last_date": "7-3-2025"
     },
     {
-      "rank": "20",
+      "rank": "22",
       "name": "Eric C",
       "win_percentage": "33.33%",
       "wins_losses": "2-4",
@@ -201,7 +221,7 @@
       "last_date": "10-4-2025"
     },
     {
-      "rank": "21",
+      "rank": "23",
       "name": "Brian H",
       "win_percentage": "33.33%",
       "wins_losses": "2-4",
@@ -211,7 +231,17 @@
       "last_date": "4-3-2026"
     },
     {
-      "rank": "22",
+      "rank": "24",
+      "name": "Travis",
+      "win_percentage": "31.25%",
+      "wins_losses": "5-11",
+      "total_drafts": "8",
+      "glicko": "1330 ± 112",
+      "gxe": "34.58%",
+      "last_date": "12-3-2026"
+    },
+    {
+      "rank": "25",
       "name": "Jacob",
       "win_percentage": "30.00%",
       "wins_losses": "3-7",
@@ -221,27 +251,17 @@
       "last_date": "2-12-2026"
     },
     {
-      "rank": "23",
-      "name": "Nathan",
-      "win_percentage": "29.41%",
-      "wins_losses": "5-12",
-      "total_drafts": "8",
-      "glicko": "1378 ± 104",
-      "gxe": "38.77%",
-      "last_date": "4-10-2026"
-    },
-    {
-      "rank": "24",
-      "name": "Travis",
+      "rank": "26",
+      "name": "Collin",
       "win_percentage": "28.57%",
       "wins_losses": "4-10",
       "total_drafts": "7",
-      "glicko": "1334 ± 120",
-      "gxe": "35.02%",
-      "last_date": "2-12-2026"
+      "glicko": "1331 ± 119",
+      "gxe": "34.77%",
+      "last_date": "12-10-2026"
     },
     {
-      "rank": "25",
+      "rank": "27",
       "name": "Stephen",
       "win_percentage": "25.00%",
       "wins_losses": "5-15",
@@ -251,27 +271,17 @@
       "last_date": "12-11-2025"
     },
     {
-      "rank": "26",
-      "name": "Collin",
-      "win_percentage": "25.00%",
-      "wins_losses": "3-9",
-      "total_drafts": "6",
-      "glicko": "1306 ± 128",
-      "gxe": "32.71%",
-      "last_date": "11-26-2025"
-    },
-    {
-      "rank": "27",
-      "name": "David K",
-      "win_percentage": "0.00%",
-      "wins_losses": "0-5",
-      "total_drafts": "4",
-      "glicko": "1213 ± 182",
-      "gxe": "26.28%",
-      "last_date": "4-3-2026"
-    },
-    {
       "rank": "28",
+      "name": "David K",
+      "win_percentage": "18.18%",
+      "wins_losses": "2-9",
+      "total_drafts": "7",
+      "glicko": "1281 ± 132",
+      "gxe": "30.74%",
+      "last_date": "12-19-2026"
+    },
+    {
+      "rank": "29",
       "name": "Juwan",
       "win_percentage": "0.00%",
       "wins_losses": "0-6",

@@ -3,27 +3,27 @@
     {
       "rank": "1",
       "color": "Green",
-      "win_percentage": "58.62%"
+      "win_percentage": "54.13%"
     },
     {
       "rank": "2",
       "color": "Black",
-      "win_percentage": "51.25%"
+      "win_percentage": "50.51%"
     },
     {
       "rank": "3",
-      "color": "Blue",
-      "win_percentage": "50.57%"
+      "color": "White",
+      "win_percentage": "50.49%"
     },
     {
       "rank": "4",
-      "color": "Red",
-      "win_percentage": "49.02%"
+      "color": "Blue",
+      "win_percentage": "48.15%"
     },
     {
       "rank": "5",
-      "color": "White",
-      "win_percentage": "48.10%"
+      "color": "Red",
+      "win_percentage": "47.66%"
     }
   ]
 }
