@@ -9,10 +9,10 @@
     },
     {
       "Format": "Chaos",
-      "Win %": "48.51%",
-      "Record": "65-69",
-      "Drafts": "66",
-      "Glicko": "1586 ± 63"
+      "Win %": "48.43%",
+      "Record": "77-82",
+      "Drafts": "78",
+      "Glicko": "1616 ± 62"
     },
     {
       "Format": "Collin Cube",
@@ -22,11 +22,18 @@
       "Glicko": "1219 ± 137"
     },
     {
+      "Format": "DSK",
+      "Win %": "45.45%",
+      "Record": "5-6",
+      "Drafts": "5",
+      "Glicko": "1347 ± 128"
+    },
+    {
       "Format": "FIN",
-      "Win %": "40.00%",
-      "Record": "10-15",
-      "Drafts": "12",
-      "Glicko": "1388 ± 89"
+      "Win %": "36.36%",
+      "Record": "12-21",
+      "Drafts": "16",
+      "Glicko": "1394 ± 82"
     },
     {
       "Format": "John Cube",
@@ -37,10 +44,10 @@
     },
     {
       "Format": "MB2",
-      "Win %": "35.71%",
-      "Record": "20-36",
-      "Drafts": "28",
-      "Glicko": "1443 ± 70"
+      "Win %": "35.48%",
+      "Record": "22-40",
+      "Drafts": "31",
+      "Glicko": "1453 ± 70"
     },
     {
       "Format": "Noah Cube",
@@ -48,6 +55,13 @@
       "Record": "3-4",
       "Drafts": "3",
       "Glicko": "1369 ± 164"
+    },
+    {
+      "Format": "SOS",
+      "Win %": "50.00%",
+      "Record": "6-6",
+      "Drafts": "6",
+      "Glicko": "1428 ± 115"
     }
   ]
 }

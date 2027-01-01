@@ -9,17 +9,24 @@
     },
     {
       "Format": "Chaos",
-      "Win %": "15.38%",
-      "Record": "2-11",
-      "Drafts": "7",
-      "Glicko": "1234 ± 130"
+      "Win %": "14.29%",
+      "Record": "3-18",
+      "Drafts": "11",
+      "Glicko": "1202 ± 112"
     },
     {
       "Format": "Collin Cube",
-      "Win %": "50.00%",
-      "Record": "4-4",
-      "Drafts": "4",
-      "Glicko": "1420 ± 144"
+      "Win %": "40.00%",
+      "Record": "4-6",
+      "Drafts": "5",
+      "Glicko": "1367 ± 130"
+    },
+    {
+      "Format": "MB2",
+      "Win %": "30.00%",
+      "Record": "3-7",
+      "Drafts": "5",
+      "Glicko": "1470 ± 117"
     },
     {
       "Format": "Noah Cube",

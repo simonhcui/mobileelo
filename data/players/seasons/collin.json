@@ -79,6 +79,22 @@
       "Record": "4-8",
       "Drafts": "6",
       "Rank": "/images/rank/silver_4.jpg"
+    },
+    {
+      "Season": "17 Classic",
+      "Standing": "11",
+      "Win %": "38.10%",
+      "Record": "8-13",
+      "Drafts": "10",
+      "Rank": "/images/rank/bronze_3.jpg"
+    },
+    {
+      "Season": "17 Wildcard",
+      "Standing": "9",
+      "Win %": "55.88%",
+      "Record": "19-15",
+      "Drafts": "17",
+      "Rank": "/images/rank/gold_1.jpg"
     }
   ]
 }

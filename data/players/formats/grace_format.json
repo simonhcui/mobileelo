@@ -6,6 +6,13 @@
       "Record": "3-3",
       "Drafts": "3",
       "Glicko": "1518 ± 165"
+    },
+    {
+      "Format": "SOS",
+      "Win %": "25.00%",
+      "Record": "3-9",
+      "Drafts": "6",
+      "Glicko": "1231 ± 128"
     }
   ]
 }

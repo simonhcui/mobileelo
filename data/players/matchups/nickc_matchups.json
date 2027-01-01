@@ -20,9 +20,9 @@
     },
     {
       "Player": "Ana",
-      "Record": "4-5",
-      "Win %": "44.44%",
-      "Total Matches": 9
+      "Record": "4-7",
+      "Win %": "36.36%",
+      "Total Matches": 11
     },
     {
       "Player": "Andrew D",
@@ -35,6 +35,12 @@
       "Record": "1-2",
       "Win %": "33.33%",
       "Total Matches": 3
+    },
+    {
+      "Player": "Charles",
+      "Record": "0-1",
+      "Win %": "0.00%",
+      "Total Matches": 1
     },
     {
       "Player": "Chris A",
@@ -56,9 +62,9 @@
     },
     {
       "Player": "Eric K",
-      "Record": "1-0",
-      "Win %": "100.00%",
-      "Total Matches": 1
+      "Record": "1-1",
+      "Win %": "50.00%",
+      "Total Matches": 2
     },
     {
       "Player": "Evan K",
@@ -73,10 +79,22 @@
       "Total Matches": 1
     },
     {
+      "Player": "Felix",
+      "Record": "1-0",
+      "Win %": "100.00%",
+      "Total Matches": 1
+    },
+    {
       "Player": "Grant",
       "Record": "2-0",
       "Win %": "100.00%",
       "Total Matches": 2
+    },
+    {
+      "Player": "Jackson",
+      "Record": "1-0",
+      "Win %": "100.00%",
+      "Total Matches": 1
     },
     {
       "Player": "Jacob",
@@ -158,9 +176,9 @@
     },
     {
       "Player": "Travis",
-      "Record": "1-0",
-      "Win %": "100.00%",
-      "Total Matches": 1
+      "Record": "1-1",
+      "Win %": "50.00%",
+      "Total Matches": 2
     },
     {
       "Player": "Walski",

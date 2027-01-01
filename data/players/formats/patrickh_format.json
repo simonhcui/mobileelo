@@ -9,10 +9,10 @@
     },
     {
       "Format": "Chaos",
-      "Win %": "47.06%",
-      "Record": "8-9",
-      "Drafts": "9",
-      "Glicko": "1559 ± 98"
+      "Win %": "47.62%",
+      "Record": "10-11",
+      "Drafts": "11",
+      "Glicko": "1552 ± 90"
     },
     {
       "Format": "DMR",
@@ -23,10 +23,10 @@
     },
     {
       "Format": "MB2",
-      "Win %": "53.57%",
-      "Record": "15-13",
-      "Drafts": "14",
-      "Glicko": "1566 ± 82"
+      "Win %": "56.25%",
+      "Record": "18-14",
+      "Drafts": "16",
+      "Glicko": "1586 ± 79"
     },
     {
       "Format": "MH2",

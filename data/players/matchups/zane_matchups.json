@@ -13,6 +13,12 @@
       "Total Matches": 2
     },
     {
+      "Player": "An",
+      "Record": "2-0",
+      "Win %": "100.00%",
+      "Total Matches": 2
+    },
+    {
       "Player": "Ana",
       "Record": "1-0",
       "Win %": "100.00%",
@@ -50,9 +56,9 @@
     },
     {
       "Player": "Clayton",
-      "Record": "0-6",
+      "Record": "0-7",
       "Win %": "0.00%",
-      "Total Matches": 6
+      "Total Matches": 7
     },
     {
       "Player": "Collin",
@@ -89,6 +95,12 @@
       "Record": "6-1",
       "Win %": "85.71%",
       "Total Matches": 7
+    },
+    {
+      "Player": "Grant",
+      "Record": "1-0",
+      "Win %": "100.00%",
+      "Total Matches": 1
     },
     {
       "Player": "Jacob",
@@ -133,10 +145,16 @@
       "Total Matches": 2
     },
     {
+      "Player": "Matt H",
+      "Record": "1-0",
+      "Win %": "100.00%",
+      "Total Matches": 1
+    },
+    {
       "Player": "Matt Y",
-      "Record": "4-4",
-      "Win %": "50.00%",
-      "Total Matches": 8
+      "Record": "4-5",
+      "Win %": "44.44%",
+      "Total Matches": 9
     },
     {
       "Player": "Nathan",
@@ -146,9 +164,9 @@
     },
     {
       "Player": "Nick D",
-      "Record": "1-6",
-      "Win %": "14.29%",
-      "Total Matches": 7
+      "Record": "2-6",
+      "Win %": "25.00%",
+      "Total Matches": 8
     },
     {
       "Player": "Noah",
@@ -157,28 +175,34 @@
       "Total Matches": 2
     },
     {
+      "Player": "Patrick H",
+      "Record": "1-0",
+      "Win %": "100.00%",
+      "Total Matches": 1
+    },
+    {
       "Player": "Simon",
       "Record": "6-12",
       "Win %": "33.33%",
       "Total Matches": 18
     },
     {
-      "Player": "Sonny",
+      "Player": "Sonny L",
       "Record": "13-10",
       "Win %": "56.52%",
       "Total Matches": 23
     },
     {
       "Player": "Stephen",
-      "Record": "2-0",
-      "Win %": "100.00%",
-      "Total Matches": 2
-    },
-    {
-      "Player": "Thana",
       "Record": "2-1",
       "Win %": "66.67%",
       "Total Matches": 3
+    },
+    {
+      "Player": "Thana",
+      "Record": "3-1",
+      "Win %": "75.00%",
+      "Total Matches": 4
     },
     {
       "Player": "Todd",

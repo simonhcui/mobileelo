@@ -38,9 +38,9 @@
     },
     {
       "Player": "Chris A",
-      "Record": "2-5",
-      "Win %": "28.57%",
-      "Total Matches": 7
+      "Record": "2-7",
+      "Win %": "22.22%",
+      "Total Matches": 9
     },
     {
       "Player": "Christiaan",
@@ -50,15 +50,21 @@
     },
     {
       "Player": "Clayton",
-      "Record": "0-3",
-      "Win %": "0.00%",
-      "Total Matches": 3
+      "Record": "1-3",
+      "Win %": "25.00%",
+      "Total Matches": 4
     },
     {
       "Player": "Collin",
       "Record": "0-7",
       "Win %": "0.00%",
       "Total Matches": 7
+    },
+    {
+      "Player": "Daniel L",
+      "Record": "1-0",
+      "Win %": "100.00%",
+      "Total Matches": 1
     },
     {
       "Player": "David K",
@@ -80,6 +86,12 @@
     },
     {
       "Player": "Jacob",
+      "Record": "0-2",
+      "Win %": "0.00%",
+      "Total Matches": 2
+    },
+    {
+      "Player": "Jim",
       "Record": "0-2",
       "Win %": "0.00%",
       "Total Matches": 2
@@ -122,15 +134,15 @@
     },
     {
       "Player": "Luke",
-      "Record": "3-3",
-      "Win %": "50.00%",
-      "Total Matches": 6
+      "Record": "3-4",
+      "Win %": "42.86%",
+      "Total Matches": 7
     },
     {
       "Player": "Marco",
-      "Record": "1-0",
+      "Record": "3-0",
       "Win %": "100.00%",
-      "Total Matches": 1
+      "Total Matches": 3
     },
     {
       "Player": "Matt Y",
@@ -140,9 +152,9 @@
     },
     {
       "Player": "Nathan",
-      "Record": "1-0",
-      "Win %": "100.00%",
-      "Total Matches": 1
+      "Record": "1-1",
+      "Win %": "50.00%",
+      "Total Matches": 2
     },
     {
       "Player": "Nick C",
@@ -163,7 +175,7 @@
       "Total Matches": 1
     },
     {
-      "Player": "Sonny",
+      "Player": "Sonny L",
       "Record": "1-0",
       "Win %": "100.00%",
       "Total Matches": 1
@@ -188,15 +200,15 @@
     },
     {
       "Player": "Tony",
-      "Record": "1-3",
-      "Win %": "25.00%",
-      "Total Matches": 4
+      "Record": "1-4",
+      "Win %": "20.00%",
+      "Total Matches": 5
     },
     {
       "Player": "Travis",
-      "Record": "0-3",
-      "Win %": "0.00%",
-      "Total Matches": 3
+      "Record": "1-3",
+      "Win %": "25.00%",
+      "Total Matches": 4
     },
     {
       "Player": "Walski",

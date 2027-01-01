@@ -50,9 +50,9 @@
     },
     {
       "Player": "Chris A",
-      "Record": "9-10",
-      "Win %": "47.37%",
-      "Total Matches": 19
+      "Record": "10-10",
+      "Win %": "50.00%",
+      "Total Matches": 20
     },
     {
       "Player": "Clayton",
@@ -62,9 +62,9 @@
     },
     {
       "Player": "Collin",
-      "Record": "1-5",
-      "Win %": "16.67%",
-      "Total Matches": 6
+      "Record": "2-6",
+      "Win %": "25.00%",
+      "Total Matches": 8
     },
     {
       "Player": "David K",
@@ -107,6 +107,12 @@
       "Record": "6-3",
       "Win %": "66.67%",
       "Total Matches": 9
+    },
+    {
+      "Player": "Jim",
+      "Record": "0-1",
+      "Win %": "0.00%",
+      "Total Matches": 1
     },
     {
       "Player": "John K",
@@ -164,9 +170,9 @@
     },
     {
       "Player": "Nathan",
-      "Record": "0-1",
+      "Record": "0-3",
       "Win %": "0.00%",
-      "Total Matches": 1
+      "Total Matches": 3
     },
     {
       "Player": "Nick C",
@@ -182,9 +188,9 @@
     },
     {
       "Player": "Noah",
-      "Record": "2-4",
-      "Win %": "33.33%",
-      "Total Matches": 6
+      "Record": "2-5",
+      "Win %": "28.57%",
+      "Total Matches": 7
     },
     {
       "Player": "Patrick H",
@@ -199,7 +205,7 @@
       "Total Matches": 16
     },
     {
-      "Player": "Sonny",
+      "Player": "Sonny L",
       "Record": "4-2",
       "Win %": "66.67%",
       "Total Matches": 6

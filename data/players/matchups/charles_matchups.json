@@ -49,7 +49,19 @@
       "Total Matches": 1
     },
     {
+      "Player": "Jackson",
+      "Record": "2-0",
+      "Win %": "100.00%",
+      "Total Matches": 2
+    },
+    {
       "Player": "Jacob",
+      "Record": "2-0",
+      "Win %": "100.00%",
+      "Total Matches": 2
+    },
+    {
+      "Player": "Jim",
       "Record": "2-0",
       "Win %": "100.00%",
       "Total Matches": 2
@@ -79,6 +91,12 @@
       "Total Matches": 2
     },
     {
+      "Player": "Luke",
+      "Record": "1-0",
+      "Win %": "100.00%",
+      "Total Matches": 1
+    },
+    {
       "Player": "Marco",
       "Record": "1-0",
       "Win %": "100.00%",
@@ -103,6 +121,12 @@
       "Total Matches": 1
     },
     {
+      "Player": "Nick C",
+      "Record": "1-0",
+      "Win %": "100.00%",
+      "Total Matches": 1
+    },
+    {
       "Player": "Nick D",
       "Record": "1-0",
       "Win %": "100.00%",
@@ -110,12 +134,12 @@
     },
     {
       "Player": "Noah",
-      "Record": "1-2",
-      "Win %": "33.33%",
-      "Total Matches": 3
+      "Record": "2-2",
+      "Win %": "50.00%",
+      "Total Matches": 4
     },
     {
-      "Player": "Sonny",
+      "Player": "Sonny L",
       "Record": "0-2",
       "Win %": "0.00%",
       "Total Matches": 2

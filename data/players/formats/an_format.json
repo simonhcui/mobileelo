@@ -1,0 +1,32 @@
+{
+  "formatData": [
+    {
+      "Format": "Chaos",
+      "Win %": "40.00%",
+      "Record": "4-6",
+      "Drafts": "5",
+      "Glicko": "1529 ± 131"
+    },
+    {
+      "Format": "FIN",
+      "Win %": "37.50%",
+      "Record": "3-5",
+      "Drafts": "4",
+      "Glicko": "1301 ± 133"
+    },
+    {
+      "Format": "MB2",
+      "Win %": "52.63%",
+      "Record": "10-9",
+      "Drafts": "9",
+      "Glicko": "1631 ± 94"
+    },
+    {
+      "Format": "SOS",
+      "Win %": "33.33%",
+      "Record": "2-4",
+      "Drafts": "3",
+      "Glicko": "1385 ± 167"
+    }
+  ]
+}

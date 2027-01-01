@@ -29,6 +29,13 @@
       "Glicko": "1590 ± 107"
     },
     {
+      "Format": "ELD",
+      "Win %": "55.56%",
+      "Record": "5-4",
+      "Drafts": "4",
+      "Glicko": "1655 ± 138"
+    },
+    {
       "Format": "FIN",
       "Win %": "0.00%",
       "Record": "0-6",
@@ -37,10 +44,10 @@
     },
     {
       "Format": "MB2",
-      "Win %": "32.14%",
-      "Record": "9-19",
-      "Drafts": "14",
-      "Glicko": "1380 ± 85"
+      "Win %": "33.33%",
+      "Record": "12-24",
+      "Drafts": "18",
+      "Glicko": "1439 ± 81"
     },
     {
       "Format": "MH1",

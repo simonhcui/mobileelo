@@ -1,6 +1,13 @@
 {
   "formatData": [
     {
+      "Format": "Chaos",
+      "Win %": "100.00%",
+      "Record": "8-0",
+      "Drafts": "4",
+      "Glicko": "1958 ± 150"
+    },
+    {
       "Format": "MB2",
       "Win %": "63.64%",
       "Record": "14-8",

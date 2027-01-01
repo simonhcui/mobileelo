@@ -9,10 +9,10 @@
     },
     {
       "Format": "Chaos",
-      "Win %": "39.22%",
-      "Record": "20-31",
-      "Drafts": "26",
-      "Glicko": "1454 ± 67"
+      "Win %": "38.46%",
+      "Record": "25-40",
+      "Drafts": "33",
+      "Glicko": "1454 ± 65"
     },
     {
       "Format": "DMR",
@@ -22,11 +22,18 @@
       "Glicko": "1401 ± 107"
     },
     {
+      "Format": "DSK",
+      "Win %": "33.33%",
+      "Record": "2-4",
+      "Drafts": "3",
+      "Glicko": "1347 ± 163"
+    },
+    {
       "Format": "FIN",
-      "Win %": "28.57%",
-      "Record": "4-10",
-      "Drafts": "7",
-      "Glicko": "1334 ± 120"
+      "Win %": "31.25%",
+      "Record": "5-11",
+      "Drafts": "8",
+      "Glicko": "1330 ± 112"
     },
     {
       "Format": "MB1",
@@ -37,10 +44,10 @@
     },
     {
       "Format": "MB2",
-      "Win %": "22.22%",
-      "Record": "6-21",
-      "Drafts": "13",
-      "Glicko": "1228 ± 91"
+      "Win %": "20.69%",
+      "Record": "6-23",
+      "Drafts": "14",
+      "Glicko": "1219 ± 90"
     },
     {
       "Format": "MH2",

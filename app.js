@@ -150,6 +150,9 @@ app.get("/search", (req, res) => {
     "grant",
     "felix",
     "jackson",
+    "an",
+    "brian h",
+    "jim",
   ];
 
   if (searchQuery) {

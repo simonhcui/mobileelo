@@ -2,24 +2,31 @@
   "formatData": [
     {
       "Format": "Chaos",
-      "Win %": "43.68%",
-      "Record": "38-49",
-      "Drafts": "43",
-      "Glicko": "1596 ± 63"
+      "Win %": "44.14%",
+      "Record": "49-62",
+      "Drafts": "55",
+      "Glicko": "1574 ± 64"
+    },
+    {
+      "Format": "DSK",
+      "Win %": "46.67%",
+      "Record": "7-8",
+      "Drafts": "7",
+      "Glicko": "1485 ± 115"
     },
     {
       "Format": "FIN",
-      "Win %": "48.78%",
-      "Record": "20-21",
-      "Drafts": "20",
-      "Glicko": "1508 ± 75"
+      "Win %": "51.11%",
+      "Record": "23-22",
+      "Drafts": "22",
+      "Glicko": "1535 ± 73"
     },
     {
       "Format": "MB2",
-      "Win %": "45.74%",
-      "Record": "43-51",
-      "Drafts": "46",
-      "Glicko": "1540 ± 66"
+      "Win %": "46.61%",
+      "Record": "55-63",
+      "Drafts": "58",
+      "Glicko": "1563 ± 64"
     },
     {
       "Format": "MH1",
@@ -27,6 +34,13 @@
       "Record": "13-7",
       "Drafts": "10",
       "Glicko": "1676 ± 99"
+    },
+    {
+      "Format": "MH2",
+      "Win %": "16.67%",
+      "Record": "1-5",
+      "Drafts": "3",
+      "Glicko": "1374 ± 170"
     },
     {
       "Format": "NEO",
@@ -38,9 +52,16 @@
     {
       "Format": "Noah Cube",
       "Win %": "50.00%",
-      "Record": "8-8",
-      "Drafts": "8",
-      "Glicko": "1410 ± 110"
+      "Record": "9-9",
+      "Drafts": "9",
+      "Glicko": "1385 ± 105"
+    },
+    {
+      "Format": "SOS",
+      "Win %": "50.00%",
+      "Record": "11-11",
+      "Drafts": "11",
+      "Glicko": "1488 ± 95"
     }
   ]
 }

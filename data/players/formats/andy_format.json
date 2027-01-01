@@ -2,10 +2,10 @@
   "formatData": [
     {
       "Format": "MB2",
-      "Win %": "50.00%",
-      "Record": "3-3",
-      "Drafts": "3",
-      "Glicko": "1591 ± 155"
+      "Win %": "37.50%",
+      "Record": "3-5",
+      "Drafts": "4",
+      "Glicko": "1495 ± 133"
     }
   ]
 }

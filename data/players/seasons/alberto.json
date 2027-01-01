@@ -2,51 +2,59 @@
   "tableData": [
     {
       "Season": "5",
-      "Ranking": "NR",
+      "Standing": "NR",
       "Win %": "68.00%",
       "Record": "17-8",
       "Drafts": "8",
-      "Glicko": "1660 ± 88"
+      "Rank": "N/A"
     },
     {
       "Season": "6",
-      "Ranking": "1",
+      "Standing": "1",
       "Win %": "63.83%",
       "Record": "30-17",
       "Drafts": "22",
-      "Glicko": "1629 ± 74"
+      "Rank": "N/A"
     },
     {
       "Season": "7",
-      "Ranking": "3",
+      "Standing": "3",
       "Win %": "66.67%",
       "Record": "18-9",
       "Drafts": "13",
-      "Glicko": "1778 ± 85"
+      "Rank": "N/A"
     },
     {
       "Season": "12",
-      "Ranking": "NR",
+      "Standing": "NR",
       "Win %": "71.43%",
       "Record": "10-4",
       "Drafts": "7",
-      "Glicko": "1642 ± 114"
+      "Rank": "N/A"
     },
     {
       "Season": "13",
-      "Ranking": "NR",
+      "Standing": "NR",
       "Win %": "57.14%",
       "Record": "4-3",
       "Drafts": "4",
-      "Glicko": "1461 ± 152"
+      "Rank": "N/A"
     },
     {
       "Season": "14",
-      "Ranking": "NR",
+      "Standing": "NR",
       "Win %": "60.00%",
       "Record": "6-4",
       "Drafts": "5",
-      "Glicko": "1562 ± 122"
+      "Rank": "N/A"
+    },
+    {
+      "Season": "17 Wildcard",
+      "Standing": "NR",
+      "Win %": "50.00%",
+      "Record": "5-5",
+      "Drafts": "5",
+      "Rank": "/images/rank/bronze_3.jpg"
     }
   ],
 

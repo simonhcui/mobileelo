@@ -55,10 +55,28 @@
       "Total Matches": 2
     },
     {
+      "Player": "Eric K",
+      "Record": "0-1",
+      "Win %": "0.00%",
+      "Total Matches": 1
+    },
+    {
       "Player": "Evan S",
       "Record": "2-2",
       "Win %": "50.00%",
       "Total Matches": 4
+    },
+    {
+      "Player": "Felix",
+      "Record": "1-0",
+      "Win %": "100.00%",
+      "Total Matches": 1
+    },
+    {
+      "Player": "Jackson",
+      "Record": "0-1",
+      "Win %": "0.00%",
+      "Total Matches": 1
     },
     {
       "Player": "Jacob",
@@ -86,9 +104,9 @@
     },
     {
       "Player": "Luke",
-      "Record": "1-0",
-      "Win %": "100.00%",
-      "Total Matches": 1
+      "Record": "1-1",
+      "Win %": "50.00%",
+      "Total Matches": 2
     },
     {
       "Player": "Matt Y",
@@ -104,9 +122,9 @@
     },
     {
       "Player": "Nick C",
-      "Record": "5-4",
-      "Win %": "55.56%",
-      "Total Matches": 9
+      "Record": "7-4",
+      "Win %": "63.64%",
+      "Total Matches": 11
     },
     {
       "Player": "Nick D",
@@ -131,6 +149,12 @@
       "Record": "1-1",
       "Win %": "50.00%",
       "Total Matches": 2
+    },
+    {
+      "Player": "Thana",
+      "Record": "0-1",
+      "Win %": "0.00%",
+      "Total Matches": 1
     },
     {
       "Player": "Todd",
