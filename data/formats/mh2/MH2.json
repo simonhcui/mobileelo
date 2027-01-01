@@ -88,7 +88,7 @@
       "total_drafts": "5",
       "glicko": "1531 ± 119",
       "gxe": "52.92%",
-      "last_date": "9-7-24"
+      "last_date": "9-7-2024"
     },
     {
       "rank": "10",
@@ -98,7 +98,7 @@
       "total_drafts": "5",
       "glicko": "1545 ± 112",
       "gxe": "54.21%",
-      "last_date": "12-14-23"
+      "last_date": "12-14-2023"
     },
     {
       "rank": "11",
@@ -118,7 +118,7 @@
       "total_drafts": "13",
       "glicko": "1584 ± 88",
       "gxe": "57.87%",
-      "last_date": "10-28-23"
+      "last_date": "10-28-2023"
     },
     {
       "rank": "13",
@@ -222,16 +222,6 @@
     },
     {
       "rank": "23",
-      "name": "Sonny",
-      "win_percentage": "33.33%",
-      "wins_losses": "5-10",
-      "total_drafts": "7",
-      "glicko": "1357 ± 126",
-      "gxe": "36.96%",
-      "last_date": "8-31-2023"
-    },
-    {
-      "rank": "24",
       "name": "Patrick H",
       "win_percentage": "33.33%",
       "wins_losses": "2-4",
@@ -241,7 +231,7 @@
       "last_date": "12-14-2024"
     },
     {
-      "rank": "25",
+      "rank": "24",
       "name": "Winston",
       "win_percentage": "33.33%",
       "wins_losses": "2-4",
@@ -251,7 +241,7 @@
       "last_date": "11-16-2024"
     },
     {
-      "rank": "26",
+      "rank": "25",
       "name": "David K",
       "win_percentage": "33.33%",
       "wins_losses": "2-4",
@@ -261,6 +251,16 @@
       "last_date": "12-19-2026"
     },
     {
+      "rank": "26",
+      "name": "Sonny L",
+      "win_percentage": "30.00%",
+      "wins_losses": "3-7",
+      "total_drafts": "5",
+      "glicko": "1357 ± 126",
+      "gxe": "36.96%",
+      "last_date": "8-31-2023"
+    },
+    {
       "rank": "27",
       "name": "Mike",
       "win_percentage": "28.57%",
@@ -268,7 +268,7 @@
       "total_drafts": "3",
       "glicko": "1285 ± 231",
       "gxe": "32.20%",
-      "last_date": "5-13-23"
+      "last_date": "5-13-2023"
     },
     {
       "rank": "28",
@@ -308,7 +308,7 @@
       "total_drafts": "4",
       "glicko": "1250 ± 194",
       "gxe": "29.08%",
-      "last_date": "11-18-23"
+      "last_date": "11-18-2023"
     },
     {
       "rank": "32",
@@ -328,7 +328,7 @@
       "total_drafts": "6",
       "glicko": "1165 ± 142",
       "gxe": "22.53%",
-      "last_date": "9-7-24"
+      "last_date": "9-7-2024"
     }
   ]
 }

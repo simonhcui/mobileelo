@@ -1,6 +1,13 @@
 {
   "formatData": [
     {
+      "Format": "2X2",
+      "Win %": "25.00%",
+      "Record": "2-6",
+      "Drafts": "3",
+      "Glicko": "1343 ± 158"
+    },
+    {
       "Format": "MH2",
       "Win %": "10.00%",
       "Record": "1-9",

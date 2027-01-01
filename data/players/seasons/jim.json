@@ -1,0 +1,52 @@
+{
+  "tableData": [
+    {
+      "Season": "14",
+      "Standing": "NR",
+      "Win %": "33.33%",
+      "Record": "3-6",
+      "Drafts": "5",
+      "Rank": "N/A"
+    },
+    {
+      "Season": "15 Weekday",
+      "Standing": "NR",
+      "Win %": "76.92%",
+      "Record": "10-3",
+      "Drafts": "7",
+      "Rank": "/images/rank/silver_3.jpg"
+    },
+    {
+      "Season": "16 Weekday",
+      "Standing": "NR",
+      "Win %": "37.50%",
+      "Record": "3-5",
+      "Drafts": "4",
+      "Rank": "/images/rank/bronze_4.jpg"
+    },
+    {
+      "Season": "16 Weekend",
+      "Standing": "NR",
+      "Win %": "75.00%",
+      "Record": "3-1",
+      "Drafts": "2",
+      "Rank": "/images/rank/silver_1.jpg"
+    },
+    {
+      "Season": "17 Classic",
+      "Standing": "2",
+      "Win %": "65.62%",
+      "Record": "21-11",
+      "Drafts": "17",
+      "Rank": "/images/rank/plat_2.jpg"
+    },
+    {
+      "Season": "17 Wildcard",
+      "Standing": "NR",
+      "Win %": "47.06%",
+      "Record": "8-9",
+      "Drafts": "8",
+      "Rank": "/images/rank/bronze_2.jpg"
+    }
+  ]
+}

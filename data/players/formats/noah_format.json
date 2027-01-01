@@ -1,6 +1,13 @@
 {
   "formatData": [
     {
+      "Format": "2X2",
+      "Win %": "42.86%",
+      "Record": "3-4",
+      "Drafts": "3",
+      "Glicko": "1544 ± 144"
+    },
+    {
       "Format": "Adam Cube",
       "Win %": "48.15%",
       "Record": "13-14",

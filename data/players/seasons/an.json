@@ -1,0 +1,28 @@
+{
+  "tableData": [
+    {
+      "Season": "16 Weekday",
+      "Standing": "NR",
+      "Win %": "43.48%",
+      "Record": "10-13",
+      "Drafts": "11",
+      "Rank": "/images/rank/bronze_2.jpg"
+    },
+    {
+      "Season": "17 Classic",
+      "Standing": "NR",
+      "Win %": "41.82%",
+      "Record": "23-32",
+      "Drafts": "27",
+      "Rank": "/images/rank/bronze_2.jpg"
+    },
+    {
+      "Season": "17 Wildcard",
+      "Standing": "NR",
+      "Win %": "50.00%",
+      "Record": "10-10",
+      "Drafts": "10",
+      "Rank": "/images/rank/silver_2.jpg"
+    }
+  ]
+}

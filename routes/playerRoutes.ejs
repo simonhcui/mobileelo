@@ -13,12 +13,18 @@ const alanDataMatchup = require("../data/players/matchups/alan_matchups.json");
 const albertoData = require("../data/players/seasons/alberto.json");
 const albertoDataFormat = require("../data/players/formats/alberto_format.json");
 const albertoDataMatchup = require("../data/players/matchups/alberto_matchups.json");
+const anData = require("../data/players/seasons/an.json");
+const anDataFormat = require("../data/players/formats/an_format.json");
+const anDataMatchup = require("../data/players/matchups/an_matchups.json");
 const anaData = require("../data/players/seasons/ana.json");
 const anaDataFormat = require("../data/players/formats/ana_format.json");
 const anaDataMatchup = require("../data/players/matchups/ana_matchups.json");
 const andrewdData = require("../data/players/seasons/andrewd.json");
 const andrewdDataFormat = require("../data/players/formats/andrewd_format.json");
 const andrewdDataMatchup = require("../data/players/matchups/andrewd_matchups.json");
+const brianhData = require("../data/players/seasons/brianh.json");
+const brianhDataFormat = require("../data/players/formats/brianh_format.json");
+const brianhDataMatchup = require("../data/players/matchups/brianh_matchups.json");
 const chrisaData = require("../data/players/seasons/chrisa.json");
 const chrisaDataFormat = require("../data/players/formats/chrisa_format.json");
 const chrisaDataMatchup = require("../data/players/matchups/chrisa_matchups.json");
@@ -55,6 +61,9 @@ const jacksonDataMatchup = require("../data/players/matchups/jackson_matchups.js
 const jacobData = require("../data/players/seasons/jacob.json");
 const jacobDataFormat = require("../data/players/formats/jacob_format.json");
 const jacobDataMatchup = require("../data/players/matchups/jacob_matchups.json");
+const jimData = require("../data/players/seasons/jim.json");
+const jimDataFormat = require("../data/players/formats/jim_format.json");
+const jimDataMatchup = require("../data/players/matchups/jim_matchups.json");
 const johnData = require("../data/players/seasons/johnk.json");
 const johnDataFormat = require("../data/players/formats/johnk_format.json");
 const johnDataMatchup = require("../data/players/matchups/johnk_matchups.json");
@@ -101,8 +110,8 @@ const simonData = require("../data/players/seasons/simon.json");
 const simonDataFormat = require("../data/players/formats/simon_format.json");
 const simonDataMatchup = require("../data/players/matchups/simon_matchups.json");
 const sonnyData = require("../data/players/seasons/sonny.json");
-const sonnyDataFormat = require("../data/players/formats/sonny_format.json");
-const sonnyDataMatchup = require("../data/players/matchups/sonny_matchups.json");
+const sonnyDataFormat = require("../data/players/formats/sonnyl_format.json");
+const sonnyDataMatchup = require("../data/players/matchups/sonnyl_matchups.json");
 const stephenData = require("../data/players/seasons/stephen.json");
 const stephenDataFormat = require("../data/players/formats/stephen_format.json");
 const stephenDataMatchup = require("../data/players/matchups/stephen_matchups.json");
@@ -735,6 +744,57 @@ router.get("/jackson", (req, res) => {
     tableData: jacksonData.tableData,
     formatData: jacksonDataFormat.formatData,
     matchups: jacksonDataMatchup.matchups,
+    profiles: profileNames,
+  });
+});
+
+router.get("/brianh", (req, res) => {
+  res.render("players/brianh", {
+    title: "Brian H",
+    id: req.params.id,
+    imagePath: "/images/profile/brianhprofile.jpg",
+    planeswalkerPath: "/images/planeswalker/Novice.jpg",
+    tableData: brianhData.tableData,
+    formatData: brianhDataFormat.formatData,
+    matchups: brianhDataMatchup.matchups,
+    profiles: profileNames,
+  });
+});
+
+router.get("/an", (req, res) => {
+  res.render("players/an", {
+    title: "An",
+    id: req.params.id,
+    imagePath: "/images/profile/anprofile.jpg",
+    planeswalkerPath: "/images/planeswalker/Prodigy.jpg",
+    tableData: anData.tableData,
+    formatData: anDataFormat.formatData,
+    matchups: anDataMatchup.matchups,
+    profiles: profileNames,
+  });
+});
+
+router.get("/jim", (req, res) => {
+  const profileImages = [
+    "/images/profile/jim/1.jpg",
+    "/images/profile/jim/2.jpg",
+    "/images/profile/jim/3.jpg",
+    "/images/profile/jim/4.jpg",
+    "/images/profile/jim/5.jpg",
+    "/images/profile/jim/6.jpg"
+  ];
+
+  const randomImage =
+    profileImages[Math.floor(Math.random() * profileImages.length)];
+
+  res.render("players/jim", {
+    title: "Jim",
+    id: req.params.id,
+    imagePath: randomImage,
+    planeswalkerPath: "/images/planeswalker/Apprentice.jpg",
+    tableData: jimData.tableData,
+    formatData: jimDataFormat.formatData,
+    matchups: jimDataMatchup.matchups,
     profiles: profileNames,
   });
 });
